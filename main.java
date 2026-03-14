@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-Feature update added
-=======
-Bug fixed.here
->>>>>>> bug-fix
+Hello Java Program
